@@ -1,0 +1,9 @@
+# sources.lock — pinned audit lists for the Afterstring public citation screen
+# Pinned 17 Dec 2026 (PST). The third-party CSV files are not redistributed in this repository.
+# Download each file from its URL, then check its byte count and SHA-256 against this lock.
+# Row counts are parsed CSV records, excluding the header row.
+#
+# name	url	bytes	rows	sha256
+blacklight	https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv	460963	500	d48fc53db7a45aca4b6594eccd140f08df842649cae5a968c128450f46f3e931
+metascience	https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv	1400208	412	e90e220799417f5d06abeb7db97992d330cf9474717626213bbdd65815b26164
+retraction_watch	https://gitlab.com/crossref/retraction-watch-data/-/raw/8c267ace4798bc0fcb4a0d3ad66d65a70693e00a/retraction_watch.csv	69032736	74800	dcd1c0479998815a155ec4df074760c3b38abaa829bdbb92429be49efa9fb634

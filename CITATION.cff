@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Afterstring public citation screen: RNG-data audit lists and retraction checks on the Afterstring public corpus"
+type: software
+authors:
+  - family-names: Sham
+    given-names: Paddy
+version: 1.0.0
+date-released: "2026-12-17"
+repository-code: "https://github.com/IAmPaddySham/afterstring-citation-screen"
+license: Apache-2.0
+abstract: >-
+  Inspection package for a screen of the external academic citations in the
+  Afterstring public corpus against the December 2026 Blacklight and Metascience
+  Observatory RNG-data audit lists and the Retraction Watch database. Result:
+  0 matches, 0 retractions or expressions of concern, 0 modules isolated; one
+  publisher Author Correction disclosed. Code is Apache-2.0; documents and data
+  are CC BY 4.0 (see NOTICE).
+keywords:
+  - citation screening
+  - research integrity
+  - reproducibility
+  - Afterstring
