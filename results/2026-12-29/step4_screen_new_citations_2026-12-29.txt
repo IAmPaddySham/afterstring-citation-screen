@@ -1,0 +1,24 @@
+# wrapper 2026-12-29: unmodified screen.py sha256=1d3a3106781d23ff63d8c4827c67547e0c44bbe12a26f1c0743aabd43e8b27ba
+# lock actually used: AUDIT-SNAPSHOTS/sources_2026-12-29.lock sha256=eb76d79ce16ca78b3c524de3ec9328f26213bba75dcb0b6610b235ea2d3088a6
+# citations actually used: results/2026-12-29/step4_new_citations_2026-12-29.csv sha256=594e4f9be6cd80b7a01e2efb32f712580eefb3a7c1a87ab8d202fa9635663456
+== 1. Snapshot check against AUDIT-SNAPSHOTS/sources.lock
+  blacklight: OK bytes=466414 sha256=5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d
+  metascience: OK bytes=2192764 sha256=09bc4a90100b5ba64f2020f337a34a24344228ba9d0ffedf6ec97efe8de70551
+  retraction_watch: OK bytes=69266797 sha256=af6c0d02c4ad8cc617ed6445fb385183505ffeba05ca131e8840cfa6aa3bf777
+  blacklight: parsed rows=500 expected=500 OK
+  metascience: parsed rows=567 expected=567 OK
+  retraction_watch: parsed rows=75022 expected=75022 OK
+== 2. Positive control
+  10.1038/s41586-026-10464-0: Blacklight rows [194], Metascience Observatory rows [76] -> PASS
+== 3. Negative controls
+  Shannon 1948 (10.1002/j.1538-7305.1948.tb01338.x): Blacklight hits 0, Metascience Observatory hits 0 -> PASS
+  Shumailov et al. 2024 (10.1038/s41586-024-07566-y): Blacklight hits 0, Metascience Observatory hits 0 -> PASS
+== 4. Citation join (data/citations.csv)
+  N001 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  N002 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  N003 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  N004 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  N005 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  citations screened: 5; RNG-list hits: 0; Retraction Watch retractions or expressions of concern: 0
+RESULT: PASS (snapshots match sources.lock; positive and negative controls pass; 0 RNG-list hits; 0 Retraction Watch retractions or expressions of concern)
+exit=0
