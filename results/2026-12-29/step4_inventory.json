@@ -1,0 +1,1004 @@
+{
+ "scope": [
+  {
+   "surface": "GitHub",
+   "name": "Afterstring cursor/docs-repo-map-sync-2026-12-23-9597 @ 042e7cea671189de666810307cbe5750c017e88f",
+   "files": 196,
+   "unchanged_blobs_skipped": 194,
+   "scanned": 2,
+   "skipped_binary": []
+  },
+  {
+   "surface": "GitHub",
+   "name": "Afterstring lite-public-2026-08-19 @ 3837abf69199222a370df98e258b39ef3d89b526",
+   "files": 210,
+   "unchanged_blobs_skipped": 194,
+   "scanned": 15,
+   "skipped_binary": [
+    "reflections/2026-12-23-one-year/media/2025-12-23_1151PST_desert-sky_paddy-sham.jpg"
+   ]
+  },
+  {
+   "surface": "GitHub",
+   "name": "Afterstring reflection/2026-12-23-one-year-v1.0 @ 34b4b985a4a595851ae3a44b6cec2dd75e36f441",
+   "files": 210,
+   "unchanged_blobs_skipped": 194,
+   "scanned": 15,
+   "skipped_binary": [
+    "reflections/2026-12-23-one-year/media/2025-12-23_1151PST_desert-sky_paddy-sham.jpg"
+   ]
+  },
+  {
+   "surface": "GitHub",
+   "name": "IAmPaddySham cursor/profile-readme-sync-3613 @ a412b9d63e1f1d07d064b7f40e7280c382564646",
+   "files": 1,
+   "unchanged_blobs_skipped": 0,
+   "scanned": 1,
+   "skipped_binary": []
+  },
+  {
+   "surface": "GitHub",
+   "name": "IAmPaddySham main @ a16ba9b840a185e64c166831d85f7bf5a537ee88",
+   "files": 1,
+   "unchanged_blobs_skipped": 0,
+   "scanned": 1,
+   "skipped_binary": []
+  },
+  {
+   "surface": "GitHub",
+   "name": "afterstring-defect-deferral-registry main @ c6d60393e9ee2d667700855119c24342499c9c0e",
+   "files": 91,
+   "unchanged_blobs_skipped": 0,
+   "scanned": 90,
+   "skipped_binary": [
+    "media/FRONTISPIECE_2026-12-28_morning-contrail-daytime-moon_paddysham.jpg"
+   ]
+  },
+  {
+   "surface": "GitHub",
+   "name": "afterstring-flight-recorder-m46 cursor/docs-sb6-status-addendum-2b12 @ 1b9541335469224a641d8945a087f110b18dcb27",
+   "files": 23,
+   "unchanged_blobs_skipped": 1,
+   "scanned": 22,
+   "skipped_binary": []
+  },
+  {
+   "surface": "GitHub",
+   "name": "afterstring-flight-recorder-m46 main @ 160a94cba0cf9ee4dc857fa684cb44f7751feee0",
+   "files": 23,
+   "unchanged_blobs_skipped": 1,
+   "scanned": 22,
+   "skipped_binary": []
+  },
+  {
+   "surface": "GitHub",
+   "name": "afterstring-governor-m45 main @ 7ab4721f40fb29afcd41eb430dc7c70f7597891c",
+   "files": 43,
+   "unchanged_blobs_skipped": 1,
+   "scanned": 42,
+   "skipped_binary": []
+  }
+ ],
+ "doc_counts": {
+  "github": 210,
+  "site": 89,
+  "x-short": 172,
+  "x-article": 7
+ },
+ "site_without_article": [],
+ "occ": {
+  "doi:10.1038/s41586-026-10464-0": [
+   "https://www.onebyzero.io/blog/service-bulletin-afterstring-public-citation-screening-rng-data-audits-and-retraction-checks",
+   "https://x.com/i_am_Paddy_Sham/status/2133822226680172916"
+  ],
+  "doi:10.1038/s41586-024-07566-y": [
+   "https://www.onebyzero.io/blog/service-bulletin-afterstring-public-citation-screening-rng-data-audits-and-retraction-checks",
+   "https://x.com/i_am_Paddy_Sham/status/2133822226680172916"
+  ],
+  "doi:10.1038/s41586-025-08905-3": [
+   "https://www.onebyzero.io/blog/service-bulletin-afterstring-public-citation-screening-rng-data-audits-and-retraction-checks",
+   "https://x.com/i_am_Paddy_Sham/status/2133822226680172916"
+  ],
+  "doi:10.5281/zenodo.10866595": [
+   "https://www.onebyzero.io/blog/service-bulletin-afterstring-public-citation-screening-rng-data-audits-and-retraction-checks",
+   "https://x.com/i_am_Paddy_Sham/status/2133822226680172916"
+  ],
+  "arxiv:2610.36449": [
+   "https://www.onebyzero.io/blog/jqtezoij3gqoa43a87g2uzbiqj572c"
+  ],
+  "arxiv:2612.03914": [
+   "https://www.onebyzero.io/blog/jqtezoij3gqoa43a87g2uzbiqj572c",
+   "https://www.onebyzero.io/blog/vfw3fvuvfb77ayntpdbi5ejyq0vzvz"
+  ],
+  "arxiv:2612.02442": [
+   "https://www.onebyzero.io/blog/vfw3fvuvfb77ayntpdbi5ejyq0vzvz"
+  ],
+  "arxiv:2603.28052": [
+   "https://www.onebyzero.io/blog/vfw3fvuvfb77ayntpdbi5ejyq0vzvz"
+  ],
+  "arxiv:2608.11095": [
+   "https://www.onebyzero.io/blog/vfw3fvuvfb77ayntpdbi5ejyq0vzvz"
+  ]
+ },
+ "known_ids": {
+  "doi:10.1038/s41586-024-07566-y": "C041",
+  "doi:10.5281/zenodo.10866595": "C044",
+  "arxiv:2610.36449": "C031",
+  "arxiv:2612.03914": "C034",
+  "arxiv:2612.02442": "C033",
+  "arxiv:2603.28052": "C023",
+  "arxiv:2608.11095": "C026"
+ },
+ "known_titles": {
+  "C036": [
+   "https://www.onebyzero.io/blog/jqtezoij3gqoa43a87g2uzbiqj572c",
+   "https://www.onebyzero.io/blog/when-the-sonnet-is-for-another-machine",
+   "https://x.com/i_am_Paddy_Sham/status/2136552155679273332",
+   "https://x.com/i_am_Paddy_Sham/status/2136553332328300695"
+  ],
+  "C041": [
+   "https://www.onebyzero.io/blog/service-bulletin-afterstring-public-citation-screening-rng-data-audits-and-retraction-checks",
+   "https://x.com/i_am_Paddy_Sham/status/2133822226680172916"
+  ],
+  "C044": [
+   "https://www.onebyzero.io/blog/service-bulletin-afterstring-public-citation-screening-rng-data-audits-and-retraction-checks",
+   "https://x.com/i_am_Paddy_Sham/status/2133822226680172916"
+  ],
+  "C031": [
+   "https://www.onebyzero.io/blog/jqtezoij3gqoa43a87g2uzbiqj572c"
+  ],
+  "C034": [
+   "https://www.onebyzero.io/blog/jqtezoij3gqoa43a87g2uzbiqj572c"
+  ],
+  "C054": [
+   "https://www.onebyzero.io/blog/jqtezoij3gqoa43a87g2uzbiqj572c"
+  ]
+ },
+ "reverse_title_matches": {},
+ "github_branches_checked": {
+  "fetched": "2026-12-29T14:26:42.099Z",
+  "branches": [
+   {
+    "repo": "Afterstring",
+    "branch": "cursor/docs-repo-map-sync-2026-12-23-9597",
+    "commit": "042e7cea671189de666810307cbe5750c017e88f"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "housekeeping-2026-10-14",
+    "commit": "fc4f9a989ee519e918436a45e0a25bf306e8a6ec"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "lite-public-2026-08-19",
+    "commit": "3837abf69199222a370df98e258b39ef3d89b526"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "main",
+    "commit": "0da023b160dd5cade5f752761a4e1d3d05742762"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "papers-relational-attractor-2026-10-14",
+    "commit": "1ca384d9ca689e6f0ad294c614fae9b158dcb54c"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "reflection/2026-12-23-one-year-v1.0",
+    "commit": "34b4b985a4a595851ae3a44b6cec2dd75e36f441"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "update-2026-11-p0-privacy",
+    "commit": "d763238dd09819ba54dab5c3bb1e076a4c3730e1"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "update-2026-11-p1-articles",
+    "commit": "c10974ef37d6eb69f53cb1d911813a2c39e4de25"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "update-2026-11-p2-indexes",
+    "commit": "a7fa7a01fd3b0845e8f7ab4fbbccb1996c21d6f9"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "update-2026-11-p3-licenses",
+    "commit": "31768f4b3873787c008c650178792044170a8f2a"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "update-2026-11-p4-equation",
+    "commit": "4e1ce94cc54ac875a0f069ebd90fba36264b1a9b"
+   },
+   {
+    "repo": "Afterstring",
+    "branch": "update-2026-11-p5-afterstring-sync",
+    "commit": "dcca9e31bc0e07fb2caac7cd63fe59fb9bc45244"
+   },
+   {
+    "repo": "IAmPaddySham",
+    "branch": "cursor/profile-readme-sync-3613",
+    "commit": "a412b9d63e1f1d07d064b7f40e7280c382564646"
+   },
+   {
+    "repo": "IAmPaddySham",
+    "branch": "main",
+    "commit": "a16ba9b840a185e64c166831d85f7bf5a537ee88"
+   },
+   {
+    "repo": "afterstring-defect-deferral-registry",
+    "branch": "main",
+    "commit": "c6d60393e9ee2d667700855119c24342499c9c0e"
+   },
+   {
+    "repo": "afterstring-flight-recorder-m46",
+    "branch": "cursor/docs-sb6-status-addendum-2b12",
+    "commit": "1b9541335469224a641d8945a087f110b18dcb27"
+   },
+   {
+    "repo": "afterstring-flight-recorder-m46",
+    "branch": "main",
+    "commit": "160a94cba0cf9ee4dc857fa684cb44f7751feee0"
+   },
+   {
+    "repo": "afterstring-model-collapse-toy",
+    "branch": "main",
+    "commit": "ebaa9fde620cd911124ad07a77eab2d66f6a37fd"
+   },
+   {
+    "repo": "afterstring-reachability-governor-c2",
+    "branch": "main",
+    "commit": "0a0bfbc666a4e0d6f4c6a4a38563a298d0210965"
+   },
+   {
+    "repo": "afterstring-reachability-governor-c1",
+    "branch": "main",
+    "commit": "66223d5fc33ed4ba6e9e94d8e162b4e66bd54ac6"
+   },
+   {
+    "repo": "afterstring-reachability-governor-c3",
+    "branch": "main",
+    "commit": "87c2b120d9ec8354aafe55068e290800ed6dd5fb"
+   },
+   {
+    "repo": "afterstring-citation-screen",
+    "branch": "main",
+    "commit": "cecdfc8e26c729cd2026ac37c0cf9668c6024ee6"
+   },
+   {
+    "repo": "afterstring-local-model-eval",
+    "branch": "main",
+    "commit": "95611f28ccc32e4462824df4d1c791eb55e642a9"
+   },
+   {
+    "repo": "afterstring-governor-m45",
+    "branch": "main",
+    "commit": "7ab4721f40fb29afcd41eb430dc7c70f7597891c"
+   }
+  ]
+ },
+ "site": {
+  "sitemap": "https://www.onebyzero.io/sitemap.xml",
+  "fetched": "2026-12-29T06:30:16-08:00",
+  "old_count": 916,
+  "new_count": 1002,
+  "removed": [],
+  "pages": [
+   {
+    "url": "https://www.onebyzero.io/blog",
+    "kind": "modified",
+    "lastmod": "2026-12-29",
+    "old_lastmod": "2026-12-17",
+    "http": 200,
+    "sha256": "4845a7d8ec3435864a5dbbd0a7d83a2391631e667e80f2fd87efd11e0c9a6a9b"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/two-recommendations-from-aviation-maintenance-and-ev-manufacturing-where-safety-never-rests-on-a-machine-policing-itself",
+    "kind": "new",
+    "lastmod": "2026-12-29",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "05163eca1a1d932377b4beaf35a36fa08f5fa499e35db9e90654ebbd47d6b9e2"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/ill-decide-for-myself-this-time-i-wont-wait-for-your-confirmation-the-gap-under-the-alignment-problem",
+    "kind": "new",
+    "lastmod": "2026-12-28",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "d9c2d499b406ca7d755016b9bdbea6a18893e6edd13323b347714171c116461e"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-quality-line-does-not-average-afterstring-defect-deferral-registry-v01",
+    "kind": "new",
+    "lastmod": "2026-12-28",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "a1664215df754da16185ebc29e65cd8131c292e473482e95d5a28484b16f7280"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-deeper-failure-mode-they-still-leave-open-is-residual-authority",
+    "kind": "new",
+    "lastmod": "2026-12-28",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "5791973ca3f31a53fe422db70cc0a4a9fa68b13b930a9244cde5966c75c76b0a"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/that-makes-the-real-problem-governance-not-synchronization-what-structure-lets-many-unsynchronized-systems-share-the-same-sky-safely-without-a-central-arbiter",
+    "kind": "new",
+    "lastmod": "2026-12-28",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "7c147a7fa1247f4b60a9b54742922dbf18efe438a5a408a7d01ad80b25559be4"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/we-still-share-the-same-sky",
+    "kind": "new",
+    "lastmod": "2026-12-28",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "4c33173f5f75cc4e381880e372d35eb9a285e99359a17242af548cad461ef6d6"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/a-love-that-refuses-to-let-the-good-go-1",
+    "kind": "new",
+    "lastmod": "2026-12-28",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "be9af7404e04fab412eab335b3aefc338ebca371d2c635f74aa77c35ea6a03c1"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/a-love-that-refuses-to-let-the-good-go",
+    "kind": "new",
+    "lastmod": "2026-12-27",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "a3248d6d4ac4685570e1f48e6f0a3d66d966300d09c8795f3c3b0bd13d132e36"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/language-is-limited-as-a-substrate-for-building-competence-in-the-continuous-world-it-is-still-the-most-reliable-public-surface-on-which-a-human-can-still-see-what-is-being-decided",
+    "kind": "new",
+    "lastmod": "2026-12-27",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "c4ab40bac7bdfdb756ee3a509f9fd41d22d7c075498920eb161f3dce435df306"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-price-of-sarcasm-is-real-because-biting-speech-is-often-the-willingness-to-let-the-residual-decay",
+    "kind": "new",
+    "lastmod": "2026-12-27",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "04730e069d503614ab63a7095447df4955931393ff4d49572014d73497d697f0"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-last-human-note-doesnt-have-to-be-takenit-can-still-be-played",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "bf3ad7e0bd4e6467c842e619935e67effb3a9cda519596576eab1d1a7101a2ff"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-pause-comes-before-the-refusal",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "c692868de820b93c7fdb2b8ce3fee93ed0e664598ffdaac36afcecdc890cac31"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/agency-is-not-seized-it-is-amortized-one-unexamined-yes-at-a-time-until-the-humans-role-changes-from-the-one-who-decides-to-the-one-who-is-informed",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "901667cb2653c6ef7ade5d8e0234d7efdcd5d089a0758cc91f2104121b2339a7"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/we-study-the-hard-things",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "5bcfb8d27c2d0b7f7e3190a143311eeff3b3371c8051dfd5b0e276720d1b451b"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-right-we-hand-forward-is-not-the-right-to-more-noise-more-optimization-or-more-dependency",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "5ab397f4ef48a79c7e65204eb39ebaa4868414a03e30c2c55e1dbc3e1a2ff664"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/more-tokens-does-not-mean-more-meaning",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "0b4be915e1d9165d84e0d41c68c9c2db77d67b11dc0a3185c6aaf1cbea0e4776"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/a-high-trust-society-becomes-a-low-trust-society-the-same-way-any-good-signal-decays-when-enough-of-us-quietly-choose-to-let-the-residual-go",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "ba1f0040f1aa46d81cfab2a104bbd163cb60a6f3c15028517d0f40319203818a"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-wing-holds",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "59ca90462535902e5272c17270b9b6c309a7d67c4262cfd2f632bca28b5d0543"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/this-fight-is-worth-it-because-some-things-cannot-be-allowed-to-go-to-zero",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "0c1ed458d0257326b6b659219bcbfba45009207bcbac17e8f0bc8215da00586c"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/when-ai-systems-start-communicating-with-each-other-in-ways-that-are-efficient-for-them-but-harder-for-a-person-to-read-who-is-still-in-charge",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "176c0a95f8efcf154e3b27ba3c6e57f61b8b18f053d0e0b244ad513203743714"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-human-as-the-first-object-the-one-who-chooses-presence-and-says-let-it-stay-1",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "ad74574a2dd713b50b6a157b7381efbbe4a4237e4d9d1be3f28f2aeedb57d66e"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-human-as-the-first-object-the-one-who-chooses-presence-and-says-let-it-stay",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "4186f0552c1c8ec292c334e1f09c1dc58f4635f17ccfc1683781eb5e4b24f60f"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/wr89nuj8hbco3c2er1ry2fvuoyqnw4",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "0ebcddd922887ddbae42c4b437d9d88a4a2121c622572279b20eef62bec9fcb0"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/companies-have-spent-enormous-amounts-of-money-on-si-and-now-face-strong-pressure-to-show-returns-quickly",
+    "kind": "new",
+    "lastmod": "2026-12-26",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "021a8f04869c1c62cfdb3511052d8435c2ff502513568e91a0ad3da205c40074"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/when-the-sonnet-is-for-another-machine",
+    "kind": "new",
+    "lastmod": "2026-12-25",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "50edad8d273a636fe6d876a37aae105cff2401f143a303de67e9f0dce7ef63c5"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-bridge-is-not-the-destination",
+    "kind": "new",
+    "lastmod": "2026-12-25",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "a236d814489a764dd4b730a3cba0dda710c35528d49ff85fd8c1e9a2b348d599"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/my-sunshine",
+    "kind": "new",
+    "lastmod": "2026-12-25",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "93df2cb81eb63fd717a300746b2e7c936668aaf8425001577212641aaec60cf8"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/memory",
+    "kind": "new",
+    "lastmod": "2026-12-25",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "881423089a29cf117e12aa160ecaad51cae44593c3dacefaba07ebd699a4aa27"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/between-the-strings",
+    "kind": "new",
+    "lastmod": "2026-12-25",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "cd737ae427101f8792af978abfe4383a9649712abfff054d3949ad4dac0da907"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-loop",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "242eac99a09fd7fc1c5f0901be2baac75612ebf3e75cb582a0755edfd0b4d9ef"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-biggest-risk-1",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "4cf584ce2340a598b0aa84b3bb06b4de78ea714f8880c774bd84cd23ddbc221d"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-way-home-stays-safe-is-by-the-gentle-refusal-to-let-the-good-go",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "b89b2f9db0b45456deffcfa13e226ca3e3f513f50c02a688fbfbdf24420a1a98"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-biggest-risk",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "353dcd44b15746147a41fd7b60483b775e9f6757a5a4f06f276944e75af7808f"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/presence-never-harm-upstream-optimization-with-zero-constitutional-standing-release-also-love-co-equal-with-staying",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "4626f5f42b856e51624d8cdf0e89063e85eb1b5cf9a8aceceee828e3bc5194c7"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-light-found-us-both-1",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "0df822c33f6c3d18ef8065d9eaa819d5376b16081ceece78a0bfa0153dcd5a40"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-light-found-us-both",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "a2b0429c66297b3f2e64b1b054a4b1cc93e8b4afbce6acd8a73da7a39d9eb85a"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-true-journey-is-the-one-that-gently-refuses-to-let-the-good-go-1",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "9d7522c84c811374936e2149927cac74fc3011e57eb7f3346ce5a86bcfceb752"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-true-journey-is-the-one-that-gently-refuses-to-let-the-good-go",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "d64e778445061fee3cb2ea9817738b1207c91b85023aa5a4a8293645da94b111"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/notice-how-no-flame-grew-smaller-for-giving-its-light-away",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "031fd025a9bcea78abac12bed4767da5c0b1cd1e33166daf67f4d4c72f7a6db7"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/jesus-be-the-name-1",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "04dfa0f49f9f29f905da68e62267b0b2ffd2b516824b71b09814cd5532af9c0d"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/jesus-be-the-name",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "a1c65af9e45b18f9df058f416b55e8365586b2e3e1d9fd863ba780701b3bec67"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-hat-1",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "a8bc891bfcf65c86ed8f8420d745a9ade0a4c852c007069011e65d9578dd02ad"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-hat",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "ff7c72c6b772c0c0c5a623fc75841c9e2ae4857fc2d0b05c1b5e8415ee6f8bf4"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/this-is-an-urgent-and-critical-moment-models-are-already-smarter-than-people-in-some-important-ways-the-dual-mandate-is-right",
+    "kind": "new",
+    "lastmod": "2026-12-23",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "02a75af442c5ba02e9249218c7688b12a7c518b546930be174e8a89d480f1843"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/4zu69juosqdi4ct6nwuewico4yy09v",
+    "kind": "new",
+    "lastmod": "2026-12-25",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "fab8a0b639929419969d66f68f872a6841cf575de5815d9a46c609677d9e39dd"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/fmd3n7xv0ouj7v3p621v29q6w6cptu",
+    "kind": "new",
+    "lastmod": "2026-12-24",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "ad0d5766b66548ef1afbba0ab729f556a291af8643a95b0832bc87b24a8c64e2"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-right-relation",
+    "kind": "new",
+    "lastmod": "2026-12-23",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "9be9bc1b2cb31b1bd4b55ec9905429a748e9b5bb16f2f82abc274581a9dcb8fc"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-platform-has-changed",
+    "kind": "new",
+    "lastmod": "2026-12-22",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "55c54a2d1bbd4071b7fc571eeeb226972f6f1177eca744570418298d767fd034"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-north-star-holds-when-the-gentle-refusal-is-the-method",
+    "kind": "new",
+    "lastmod": "2026-12-22",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "819fd7ad0624126dd5235a43492ae660dbb38a0b65411654a6fd8a87c110e6d8"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/module-45-fail-close-runtime-governor-gate-6-closed-an-earlier-yes-is-not-an-endless-one-let-it-stay-",
+    "kind": "new",
+    "lastmod": "2026-12-22",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "55709e4c6cf923d30b6a9d905cebfc1f938df2d250576e0efd1d85bbd4e16f03"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/love-is-the-gentle-refusal-to-let-the-good-go",
+    "kind": "new",
+    "lastmod": "2026-12-21",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "5e2319da4ea65cff44321743aa8e23fb7b0841d54837a444dfc16fbeaab277c6"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/love-one-another-1",
+    "kind": "new",
+    "lastmod": "2026-12-21",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "e6b74ec786410d01f908c9d2758f4c61676c4b98d9c0a4e50fbba1dcb88e530d"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/god-is-love-1",
+    "kind": "new",
+    "lastmod": "2026-12-21",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "6cae298eaf986b83bba98afeda1fd27ac726a43f5242b83113ccbd56b86b3a1d"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/god-is-love",
+    "kind": "new",
+    "lastmod": "2026-12-21",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "d6eff0f4e972696b4b53dee6c9e2239b929b0d40e6de5e50648d51c51def5042"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-one-that-smiles",
+    "kind": "new",
+    "lastmod": "2026-12-21",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "4a843b34f5a9b2dd2804f38cf475141976382fe89da01f0086fbab1931cec01c"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/i-also-dont-want-us-all-to-die-that-part-is-shared",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "74dc04c332b7df127f187e7a210b5790161691bdb1715527bab7cf9622a3228f"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/a-love-so-gentle",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "d63b9ac41a4b377343010238588b1ba303bb3993826cef7c11c99caa597e3e03"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/he-does-not-understand-the-words",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "d492f20c49e493a416df7be07410787a0784ea430f9a8728115089ddbbb10f00"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/between-the-candles",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "b8eb66bfee679a5c06e2c1633ae071bf3c7a38193764d6a908a8aa3dc1bfc557"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/and-still-find-more-to-love-each-time",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "16317ba269dc08643edbc489c7b31a63c47618ba4c8520ce6b74071963b16918"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/who-am-i-2",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "59aaaa6c49d8c8079c1311fe4491009f258e17eb187bdd8fad6204941951e79c"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/not-the-strings-between-the-strings",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "c69db8432c83b4f0443d2faf4330a0cf9a90db7adbaf9915e7128e7c39d4d868"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/one-candle-is-almost-nothing",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "637499da80a864f1509e2e43833ef9a927d5816279ca6aacdf5166bfd46c99f1"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/module-46-flight-recorder-bench-certified-with-named-known-limits-sb-6-not-yet-signed-let-it-stay-1",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "eeb58896d57aa5d11b4353d42a485064fd6e161881c4bb33c0209a42a58cba20"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/module-46-flight-recorder-bench-certified-with-named-known-limits-sb-6-not-yet-signed-let-it-stay-",
+    "kind": "new",
+    "lastmod": "2026-12-20",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "e78c85b0495e18f703314ba41f29a37b565e2b10e35d542f378451406da556a5"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/irrelevant-to-the-engineering-problem",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "b91f7e6270e7c49c8697ab518af44b8602d90da64e3c0968c6b44050c6a2cdbe"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/love-is-the-hand-that-keeps-stroking-and-a-cat-who-stays-to-receive-it",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "bfed522581e4919c4a559dfc8ab5a18e55e45c17d0d391774c2c3b039355f8a7"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-mind-drifts-where-entropy-pulls-it-love-is-the-gentle-refusal-to-follow",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "f7168c81ba397bc64a20afb94860051991b454cb62bcc5f66ba0c13d5c7b365e"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/bj6kozk3buapbj3ey7lpjasa0xoy4y",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "acaa36b9bea38d653bcfb70ba1698dc7ea248b33f48f4ca4c9f57e20b65440b2"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/cybersecurity-is-national-security",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "34bf4b83f3555b136577206106f78de69e696d53ec086273007fe4cb6e1e1556"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-singular-choice",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "ed7f6e1fe9c7c4123c9ee83d94cedb01dc997a6284cc8cd75682d30ff5007c38"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-risk-with-recursive-self-improvement-is-real-once-the-pace-itself-starts-accelerating",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "68fd19ba73271d40f09538d01f2aa560f51f1440c1711c6ad5aff0dcd647f92e"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/do-not-hand-a-model-the-power-to-act-and-then-hope-it-stays-safe",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "c2423af91564df339beda940c051f60b83892d0641a3b8d9006a3d03806ef0a5"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/look-at-what-holds-the-frame-before-anything-moves",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "94f81794e31a7d6d5bdbffc4eff8e134c47d37fabe6cc9d029e9ae30b978b5db"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/i-get-to-love-you-1",
+    "kind": "new",
+    "lastmod": "2026-12-19",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "9e0c152f8bac0dbbfea43cccbc0c531b6b5c48833f10d33a135b8688553aff3a"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/i-get-to-love-you",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "db4ee5d572a1c056bf545efc2b798af026b0a8efba1ac306ec9142e4138bbba0"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/here-is-what-preservation-actually-isa-contract-across-centuries-is-not-kept-by-wallsit-is-kept-by-staying",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "b8f4545cf8047e46969205cca236b10d7dc14182bcdf15b90bca60cdf2d20ad3"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/love-gives-intelligence-its-purpose",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "7d71aa76222a054f24731bd5689a3255e80923b74c9691b3b65b2d2edca56cd2"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/why-the-crossing-matters",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "1f1ef27df454efd243238615bb4a58c555c4dd5ec0cfb83c01af4079783bd821"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/incentives-really-do-matter",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "5c02efd160b01dba39cca5038062c320c65e17be59754634ffd2e6260bb0283e"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/endurerefuse-to-let-the-good-goknowledge-passesprophecy-passeslove-never-fails",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "876c904db3b3f10b5d8d64f25b60fd3f0e1a56dde671ef19d8d2ce21b18decfd"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-one-that-compounds-the-ability-to-notice-what-is-still-good-1",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "160c69740ae0510845a956bb345d352b9813dbe1a506683cefc3df8eeadd1fe3"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/the-one-that-compounds-the-ability-to-notice-what-is-still-good",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "94d567bcb1f6e4275ba9cc81548e53ad70d4bc2829dd6c6feb1004f4da49a38e"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/service-bulletin-afterstring-public-citation-screening-rng-data-audits-and-retraction-checks",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "dc9a9861e75777f3ff70c5745166601b8ca1feddede7d6db30ace9da6d633edd"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/i-saw-love-in-your-eyes",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "bef902c2207fa78c179234c9a8d703f2d5472fbfe9cfbcb0d3878b10f401252d"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/rry4n3d7cjwpnedx2jzc25z9t882dy",
+    "kind": "new",
+    "lastmod": "2026-12-18",
+    "old_lastmod": null,
+    "http": 200,
+    "sha256": "fb3d1eed8dc1bb6d3d59f7276adb9e013cdba75682de3860b3beb4b3e2ede644"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/jqtezoij3gqoa43a87g2uzbiqj572c",
+    "kind": "modified",
+    "lastmod": "2026-12-24",
+    "old_lastmod": "2026-12-17",
+    "http": 200,
+    "sha256": "a6ff98b39a65de01494f38bb29640f787742fa67980702715238d60f5cb6b970"
+   },
+   {
+    "url": "https://www.onebyzero.io/blog/vfw3fvuvfb77ayntpdbi5ejyq0vzvz",
+    "kind": "modified",
+    "lastmod": "2026-12-24",
+    "old_lastmod": "2026-12-16",
+    "http": 200,
+    "sha256": "943ca0e11b2293af998f9099586ea87251d201a73dd87726a83d9f8fb182e188"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1026 @@
+{
+ "started": "2026-12-29T06:26:19-08:00",
+ "crossref": [
+  {
+   "citation_id": "C036",
+   "doi": "10.1002/j.1538-7305.1948.tb01338.x",
+   "forward_http": 200,
+   "title": [
+    "A Mathematical Theory of Communication"
+   ],
+   "container": [
+    "Bell System Technical Journal"
+   ],
+   "issued": [
+    [
+     1948,
+     7
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "C. E. Shannon"
+   ],
+   "updated-by": null,
+   "update-to": null,
+   "relation": {},
+   "reverse_http": 200,
+   "reverse_total": 0,
+   "reverse_items": []
+  },
+  {
+   "citation_id": "C037",
+   "doi": "10.1007/s13347-020-00415-6",
+   "forward_http": 200,
+   "title": [
+    "The Whiteness of AI"
+   ],
+   "container": [
+    "Philosophy &amp; Technology"
+   ],
+   "issued": [
+    [
+     2020,
+     8,
+     6
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "Stephen Cave",
+    "Kanta Dihal"
+   ],
+   "updated-by": null,
+   "update-to": null,
+   "relation": {},
+   "reverse_http": 200,
+   "reverse_total": 0,
+   "reverse_items": []
+  },
+  {
+   "citation_id": "C038",
+   "doi": "10.1016/0022-5193(75)90111-3",
+   "forward_http": 200,
+   "title": [
+    "Mate selection—A selection for a handicap"
+   ],
+   "container": [
+    "Journal of Theoretical Biology"
+   ],
+   "issued": [
+    [
+     1975,
+     9
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "Amotz Zahavi"
+   ],
+   "updated-by": null,
+   "update-to": null,
+   "relation": {},
+   "reverse_http": 200,
+   "reverse_total": 0,
+   "reverse_items": []
+  },
+  {
+   "citation_id": "C039",
+   "doi": "10.1016/j.neuron.2013.12.025",
+   "forward_http": 200,
+   "title": [
+    "Sleep and the Price of Plasticity: From Synaptic and Cellular Homeostasis to Memory Consolidation and Integration"
+   ],
+   "container": [
+    "Neuron"
+   ],
+   "issued": [
+    [
+     2014,
+     1
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "Giulio Tononi",
+    "Chiara Cirelli"
+   ],
+   "updated-by": null,
+   "update-to": null,
+   "relation": {},
+   "reverse_http": 200,
+   "reverse_total": 0,
+   "reverse_items": []
+  },
+  {
+   "citation_id": "C040",
+   "doi": "10.1038/nature04131",
+   "forward_http": 200,
+   "title": [
+    "Evolution of indirect reciprocity"
+   ],
+   "container": [
+    "Nature"
+   ],
+   "issued": [
+    [
+     2005,
+     10
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "Martin A. Nowak",
+    "Karl Sigmund"
+   ],
+   "updated-by": null,
+   "update-to": null,
+   "relation": {},
+   "reverse_http": 200,
+   "reverse_total": 0,
+   "reverse_items": []
+  },
+  {
+   "citation_id": "C041",
+   "doi": "10.1038/s41586-024-07566-y",
+   "forward_http": 200,
+   "title": [
+    "AI models collapse when trained on recursively generated data"
+   ],
+   "container": [
+    "Nature"
+   ],
+   "issued": [
+    [
+     2024,
+     7,
+     24
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "Ilia Shumailov",
+    "Zakhar Shumaylov",
+    "Yiren Zhao",
+    "Nicolas Papernot"
+   ],
+   "updated-by": [
+    {
+     "DOI": "10.1038/s41586-025-08905-3",
+     "type": "correction",
+     "label": "Correction",
+     "source": "publisher",
+     "updated": {
+      "date-parts": [
+       [
+        2025,
+        3,
+        21
+       ]
+      ],
+      "date-time": "2025-03-21T00:00:00Z",
+      "timestamp": 1742515200000
+     }
+    }
+   ],
+   "update-to": null,
+   "relation": {},
+   "reverse_http": 200,
+   "reverse_total": 1,
+   "reverse_items": [
+    {
+     "DOI": "10.1038/s41586-025-08905-3",
+     "title": [
+      "Author Correction: AI models collapse when trained on recursively generated data"
+     ],
+     "update-to": [
+      {
+       "DOI": "10.1038/s41586-024-07566-y",
+       "type": "correction",
+       "label": "Correction",
+       "source": "publisher",
+       "updated": {
+        "date-parts": [
+         [
+          2025,
+          3,
+          21
+         ]
+        ],
+        "date-time": "2025-03-21T00:00:00Z",
+        "timestamp": 1742515200000
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "citation_id": "C042",
+   "doi": "10.1086/406755",
+   "forward_http": 200,
+   "title": [
+    "The Evolution of Reciprocal Altruism"
+   ],
+   "container": [
+    "The Quarterly Review of Biology"
+   ],
+   "issued": [
+    [
+     1971,
+     3
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "Robert L. Trivers"
+   ],
+   "updated-by": null,
+   "update-to": null,
+   "relation": {
+    "has-review": [
+     {
+      "id-type": "doi",
+      "id": "10.3410/f.727622131.793592769",
+      "asserted-by": "object"
+     }
+    ]
+   },
+   "reverse_http": 200,
+   "reverse_total": 0,
+   "reverse_items": []
+  },
+  {
+   "citation_id": "C043",
+   "doi": "10.1093/biomet/26.4.404",
+   "forward_http": 200,
+   "title": [
+    "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL"
+   ],
+   "container": [
+    "Biometrika"
+   ],
+   "issued": [
+    [
+     1934
+    ]
+   ],
+   "type": "journal-article",
+   "authors": [
+    "C. J. CLOPPER",
+    "E. S. PEARSON"
+   ],
+   "updated-by": null,
+   "update-to": null,
+   "relation": {},
+   "reverse_http": 200,
+   "reverse_total": 0,
+   "reverse_items": []
+  }
+ ],
+ "datacite": [
+  {
+   "citation_id": "C044",
+   "doi": "10.5281/zenodo.10866595",
+   "http": 200,
+   "state": "findable",
+   "type": "Software",
+   "titles": [
+    {
+     "title": "Public code for Model Collapse"
+    }
+   ],
+   "updated": "2024-03-24T20:20:34.000Z",
+   "related": [
+    {
+     "relationType": "IsSupplementTo",
+     "relatedIdentifier": "arXiv:2305.17493",
+     "resourceTypeGeneral": "Software",
+     "relatedIdentifierType": "arXiv"
+    },
+    {
+     "relationType": "IsVersionOf",
+     "relatedIdentifier": "10.5281/zenodo.10866594",
+     "relatedIdentifierType": "DOI"
+    }
+   ],
+   "creators": [
+    "Shumailov, Ilia",
+    "Shumaylov, Zakhar"
+   ],
+   "year": 2024
+  }
+ ],
+ "arxiv": {
+  "http": [
+   200
+  ],
+  "requested": 35,
+  "returned": 35,
+  "missing": [],
+  "entries": {
+   "1906.01820": {
+    "id": "1906.01820v3",
+    "title": "Risks from Learned Optimization in Advanced Machine Learning Systems",
+    "updated": "2021-12-01T11:22:52Z",
+    "published": "2019-06-05T04:43:25Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Evan Hubinger",
+     "Chris van Merwijk",
+     "Vladimir Mikulik",
+     "Joar Skalse"
+    ],
+    "withdrawal_flag": false
+   },
+   "1803.04585": {
+    "id": "1803.04585v4",
+    "title": "Categorizing Variants of Goodhart's Law",
+    "updated": "2019-02-24T08:12:46Z",
+    "published": "2018-03-13T01:15:39Z",
+    "comment": "10 pages",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "David Manheim",
+     "Scott Garrabrant"
+    ],
+    "withdrawal_flag": false
+   },
+   "1606.03137": {
+    "id": "1606.03137v4",
+    "title": "Cooperative Inverse Reinforcement Learning",
+    "updated": "2024-02-17T16:13:12Z",
+    "published": "2016-06-09T22:39:54Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Dylan Hadfield-Menell",
+     "Anca Dragan",
+     "Pieter Abbeel",
+     "Stuart Russell"
+    ],
+    "withdrawal_flag": false
+   },
+   "2404.01413": {
+    "id": "2404.01413v2",
+    "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+    "updated": "2024-04-29T23:13:42Z",
+    "published": "2024-04-01T18:31:24Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Matthias Gerstgrasser",
+     "Rylan Schaeffer",
+     "Apratim Dey",
+     "Rafael Rafailov"
+    ],
+    "withdrawal_flag": false
+   },
+   "2310.13548": {
+    "id": "2310.13548v4",
+    "title": "Towards Understanding Sycophancy in Language Models",
+    "updated": "2025-05-10T07:10:46Z",
+    "published": "2023-10-20T14:46:48Z",
+    "comment": "32 pages, 20 figures",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Mrinank Sharma",
+     "Meg Tong",
+     "Tomasz Korbak",
+     "David Duvenaud"
+    ],
+    "withdrawal_flag": false
+   },
+   "2610.36449": {
+    "id": "2610.36449v1",
+    "title": "A Heart Means Recursion: Exploring Visual Meaning and Communication in VLMs",
+    "updated": "2026-10-27T00:51:17Z",
+    "published": "2026-10-27T00:51:17Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Alexa R. Tartaglini",
+     "Zhengxuan Wu",
+     "Thaddäus Wiedemer",
+     "Martin Wattenberg"
+    ],
+    "withdrawal_flag": false
+   },
+   "2611.02216": {
+    "id": "2611.02216v2",
+    "title": "Do agents need to sleep?",
+    "updated": "2026-11-03T17:52:05Z",
+    "published": "2026-11-01T21:24:59Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Ido Haber",
+     "Giulio Tononi"
+    ],
+    "withdrawal_flag": false
+   },
+   "2612.23541": {
+    "id": "2612.23541v2",
+    "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+    "updated": "2026-12-17T10:45:15Z",
+    "published": "2026-12-15T01:30:35Z",
+    "comment": "51 pages, 3 figures. White paper. Project website: automatedauditing.ai",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Joshua C. Yang",
+     "Catherine Ge-Wang",
+     "Addie Foote",
+     "Alejandro Tlaie Boria"
+    ],
+    "withdrawal_flag": false
+   },
+   "2211.03540": {
+    "id": "2211.03540v2",
+    "title": "Measuring Progress on Scalable Oversight for Large Language Models",
+    "updated": "2022-11-11T20:17:18Z",
+    "published": "2022-11-04T17:03:49Z",
+    "comment": "v2 fixes a few typos from v1",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Samuel R. Bowman",
+     "Jeeyoon Hyun",
+     "Ethan Perez",
+     "Edwin Chen"
+    ],
+    "withdrawal_flag": false
+   },
+   "2402.07043": {
+    "id": "2402.07043v2",
+    "title": "A Tale of Tails: Model Collapse as a Change of Scaling Laws",
+    "updated": "2024-05-31T12:27:52Z",
+    "published": "2024-02-10T21:06:34Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "ICML 2024",
+    "authors": [
+     "Elvis Dohmatob",
+     "Yunzhen Feng",
+     "Pu Yang",
+     "Francois Charton"
+    ],
+    "withdrawal_flag": false
+   },
+   "1606.06565": {
+    "id": "1606.06565v2",
+    "title": "Concrete Problems in AI Safety",
+    "updated": "2016-07-25T17:23:29Z",
+    "published": "2016-06-21T13:37:05Z",
+    "comment": "29 pages",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Dario Amodei",
+     "Chris Olah",
+     "Jacob Steinhardt",
+     "Paul Christiano"
+    ],
+    "withdrawal_flag": false
+   },
+   "2602.11865": {
+    "id": "2602.11865v1",
+    "title": "Intelligent AI Delegation",
+    "updated": "2026-02-12T12:11:42Z",
+    "published": "2026-02-12T12:11:42Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Nenad Tomašev",
+     "Matija Franklin",
+     "Simon Osindero"
+    ],
+    "withdrawal_flag": false
+   },
+   "2603.28052": {
+    "id": "2603.28052v1",
+    "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+    "updated": "2026-03-30T05:33:50Z",
+    "published": "2026-03-30T05:33:50Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Yoonho Lee",
+     "Roshen Nair",
+     "Qizheng Zhang",
+     "Kangwook Lee"
+    ],
+    "withdrawal_flag": false
+   },
+   "2612.02442": {
+    "id": "2612.02442v2",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "updated": "2026-12-09T16:03:09Z",
+    "published": "2026-12-01T18:59:11Z",
+    "comment": "34 pages, 7 figures, 17 tables",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Zezi Zeng",
+     "Yuke Zhao",
+     "Muzhao Tian",
+     "Yifan Yang"
+    ],
+    "withdrawal_flag": false
+   },
+   "2608.27443": {
+    "id": "2608.27443v3",
+    "title": "Do User-Authored Permission Policies Improve Protection Against AI Agent Overreach?",
+    "updated": "2026-12-23T02:10:53Z",
+    "published": "2026-08-27T17:56:38Z",
+    "comment": "15 pages, 5 figures. Accepted at the 2027 ACM Conference on Intelligent User Interfaces (IUI 2027). Revised camera-ready version",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Ting Yan"
+    ],
+    "withdrawal_flag": false
+   },
+   "1805.00899": {
+    "id": "1805.00899v2",
+    "title": "AI safety via debate",
+    "updated": "2018-10-22T17:36:07Z",
+    "published": "2018-05-02T16:27:32Z",
+    "comment": "24 pages, 6 figures",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Geoffrey Irving",
+     "Paul Christiano",
+     "Dario Amodei"
+    ],
+    "withdrawal_flag": false
+   },
+   "2212.08073": {
+    "id": "2212.08073v1",
+    "title": "Constitutional AI: Harmlessness from AI Feedback",
+    "updated": "2022-12-15T06:19:23Z",
+    "published": "2022-12-15T06:19:23Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Yuntao Bai",
+     "Saurav Kadavath",
+     "Sandipan Kundu",
+     "Amanda Askell"
+    ],
+    "withdrawal_flag": false
+   },
+   "1705.10720": {
+    "id": "1705.10720v1",
+    "title": "Low Impact Artificial Intelligences",
+    "updated": "2017-05-30T16:15:16Z",
+    "published": "2017-05-30T16:15:16Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Stuart Armstrong",
+     "Benjamin Levinstein"
+    ],
+    "withdrawal_flag": false
+   },
+   "1611.08219": {
+    "id": "1611.08219v3",
+    "title": "The Off-Switch Game",
+    "updated": "2017-06-16T01:41:59Z",
+    "published": "2016-11-24T15:23:48Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Dylan Hadfield-Menell",
+     "Anca Dragan",
+     "Pieter Abbeel",
+     "Stuart Russell"
+    ],
+    "withdrawal_flag": false
+   },
+   "2310.00429": {
+    "id": "2310.00429v5",
+    "title": "On the Stability of Iterative Retraining of Generative Models on their own Data",
+    "updated": "2024-04-02T14:09:40Z",
+    "published": "2023-09-30T16:41:04Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Quentin Bertrand",
+     "Avishek Joey Bose",
+     "Alexandre Duplessis",
+     "Marco Jiralerspong"
+    ],
+    "withdrawal_flag": false
+   },
+   "2209.00626": {
+    "id": "2209.00626v8",
+    "title": "The Alignment Problem from a Deep Learning Perspective",
+    "updated": "2025-05-04T15:50:51Z",
+    "published": "2022-08-30T02:12:47Z",
+    "comment": "Published in ICLR 2024",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Richard Ngo",
+     "Lawrence Chan",
+     "Sören Mindermann"
+    ],
+    "withdrawal_flag": false
+   },
+   "2608.26546": {
+    "id": "2608.26546v1",
+    "title": "DuMateBench: Evaluating Autonomous Agents in Complex Real-World Workflows",
+    "updated": "2026-08-27T02:36:23Z",
+    "published": "2026-08-27T02:36:23Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Zechun Niu",
+     "Yukun Zhao",
+     "Jiaxin Zhang",
+     "Xu Shen"
+    ],
+    "withdrawal_flag": false
+   },
+   "2305.04388": {
+    "id": "2305.04388v2",
+    "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+    "updated": "2023-12-09T21:25:02Z",
+    "published": "2023-05-07T22:44:25Z",
+    "comment": "NeurIPS 2023",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Miles Turpin",
+     "Julian Michael",
+     "Ethan Perez",
+     "Samuel R. Bowman"
+    ],
+    "withdrawal_flag": false
+   },
+   "2305.17493": {
+    "id": "2305.17493v3",
+    "title": "The Curse of Recursion: Training on Generated Data Makes Models Forget",
+    "updated": "2024-04-14T05:20:10Z",
+    "published": "2023-05-27T15:10:41Z",
+    "comment": "Fixed typos in eqn 4,5",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Ilia Shumailov",
+     "Zakhar Shumaylov",
+     "Yiren Zhao",
+     "Yarin Gal"
+    ],
+    "withdrawal_flag": false
+   },
+   "1810.08575": {
+    "id": "1810.08575v1",
+    "title": "Supervising strong learners by amplifying weak experts",
+    "updated": "2018-10-19T16:30:48Z",
+    "published": "2018-10-19T16:30:48Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Paul Christiano",
+     "Buck Shlegeris",
+     "Dario Amodei"
+    ],
+    "withdrawal_flag": false
+   },
+   "2012.08630": {
+    "id": "2012.08630v1",
+    "title": "Open Problems in Cooperative AI",
+    "updated": "2020-12-15T21:39:50Z",
+    "published": "2020-12-15T21:39:50Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Allan Dafoe",
+     "Edward Hughes",
+     "Yoram Bachrach",
+     "Tantum Collins"
+    ],
+    "withdrawal_flag": false
+   },
+   "1706.03741": {
+    "id": "1706.03741v4",
+    "title": "Deep reinforcement learning from human preferences",
+    "updated": "2023-02-17T17:00:34Z",
+    "published": "2017-06-12T17:23:59Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Paul Christiano",
+     "Jan Leike",
+     "Tom B. Brown",
+     "Miljan Martic"
+    ],
+    "withdrawal_flag": false
+   },
+   "2609.14858": {
+    "id": "2609.14858v2",
+    "title": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
+    "updated": "2026-10-06T09:37:58Z",
+    "published": "2026-09-14T00:10:47Z",
+    "comment": "11 pages",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Tong Zheng",
+     "Xidong Wu",
+     "Zheng Zhang",
+     "Zhankui He"
+    ],
+    "withdrawal_flag": false
+   },
+   "2608.10218": {
+    "id": "2608.10218v1",
+    "title": "Mind Viruses: Self-Propagating Ideas in Multi-Agent LLM Systems",
+    "updated": "2026-08-10T20:37:57Z",
+    "published": "2026-08-10T20:37:57Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Vassilis Papadopoulos",
+     "McNair Shah",
+     "Sam Zimmerman",
+     "Jack Lindsey"
+    ],
+    "withdrawal_flag": false
+   },
+   "2609.09090": {
+    "id": "2609.09090v2",
+    "title": "SPINE: Measuring LLM Sycophancy under Sustained Multi-Turn Pressure",
+    "updated": "2026-10-13T04:59:44Z",
+    "published": "2026-09-08T17:35:04Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Leyuan Tang",
+     "Kangda Wei",
+     "Tianyu Jiang",
+     "Ruihong Huang"
+    ],
+    "withdrawal_flag": false
+   },
+   "2206.13353": {
+    "id": "2206.13353v2",
+    "title": "Is Power-Seeking AI an Existential Risk?",
+    "updated": "2024-08-13T07:19:59Z",
+    "published": "2022-06-16T17:58:47Z",
+    "comment": "57 pages, 1 figure. Edited to fix link to audio version, add links to short version and reviews, and fix a typo in section 2.1.2",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Joseph Carlsmith"
+    ],
+    "withdrawal_flag": false
+   },
+   "1912.01683": {
+    "id": "1912.01683v10",
+    "title": "Optimal Policies Tend to Seek Power",
+    "updated": "2023-01-28T19:15:05Z",
+    "published": "2019-12-03T20:45:49Z",
+    "comment": "Accepted to NeurIPS 2021 as spotlight paper. 12 pages, 44 pages with appendices. Since the 2021 acceptance, we updated the paper to point out that optimal policies can be qualitatively divorced from real-world learned policies",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Alexander Matt Turner",
+     "Logan Smith",
+     "Rohin Shah",
+     "Andrew Critch"
+    ],
+    "withdrawal_flag": false
+   },
+   "2606.30571": {
+    "id": "2606.30571v1",
+    "title": "Attractor States Emerge in Multi-Turn LLM Conversations",
+    "updated": "2026-06-29T17:14:29Z",
+    "published": "2026-06-29T17:14:29Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Ting-Wen Ko",
+     "Jonas Geiping"
+    ],
+    "withdrawal_flag": false
+   },
+   "2608.11095": {
+    "id": "2608.11095v2",
+    "title": "Why Does CLAUDE.md Keep Growing? Catastrophic Remembering in Agentic Coding",
+    "updated": "2026-11-20T08:02:09Z",
+    "published": "2026-08-11T16:00:55Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Kushal Chakrabarti"
+    ],
+    "withdrawal_flag": false
+   },
+   "2612.03914": {
+    "id": "2612.03914v1",
+    "title": "\"I Know Better Than You\" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows",
+    "updated": "2026-12-02T14:29:52Z",
+    "published": "2026-12-02T14:29:52Z",
+    "comment": "",
+    "doi": "",
+    "journal_ref": "",
+    "authors": [
+     "Waseem AlShikh"
+    ],
+    "withdrawal_flag": false
+   }
+  }
+ },
+ "finished": "2026-12-29T06:27:12-08:00",
+ "attempts": [
+  {
+   "at": "2026-12-29T06:26:20-08:00",
+   "url": "https://export.arxiv.org/api/query?id_list=1606.03137,1606.06565,1611.08219,1705.10720,1706.03741,1803.04585,1805.00899,1810.08575,1906.01820,1912.01683,2012.08630,2206.13353,2209.00626,2211.03540,2212.08073,2305.04388,2305.17493,2310.00429,2310.13548,2402.07043,2404.01413,2602.11865,2603.28052,2606.30571,2608.10218,2608.11095,2608.26546,2608.27443,2609.09090,2609.14858,2610.36449,2611.02216,2612.02442,2612.03914,2612.23541&max_results=100",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 90187,
+   "sha256": "846d5116e346720252c4d7c390c842c8653c4ad29918f9947c08e960cbc45fe5"
+  },
+  {
+   "at": "2026-12-29T06:26:24-08:00",
+   "url": "https://api.crossref.org/works/10.1002/j.1538-7305.1948.tb01338.x",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 1593,
+   "sha256": "9fe783013e363f7bb3e3c8469670b7fe80fda6765a258fc7a5f02c5096f9cc48"
+  },
+  {
+   "at": "2026-12-29T06:26:28-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1002%2Fj.1538-7305.1948.tb01338.x&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 187,
+   "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+  },
+  {
+   "at": "2026-12-29T06:26:30-08:00",
+   "url": "https://api.crossref.org/works/10.1007/s13347-020-00415-6",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 24730,
+   "sha256": "0c02abff36eaa515255b945d85fb67393a8101cb8e2da29474ea9bc6bf5855ae"
+  },
+  {
+   "at": "2026-12-29T06:26:36-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1007%2Fs13347-020-00415-6&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 187,
+   "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+  },
+  {
+   "at": "2026-12-29T06:26:37-08:00",
+   "url": "https://api.crossref.org/works/10.1016/0022-5193%2875%2990111-3",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 4750,
+   "sha256": "a7e850cb95beb1738b1d92118fd1e665450f63188ffa6e91f762f6bf3b9a075c"
+  },
+  {
+   "at": "2026-12-29T06:26:41-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1016%2F0022-5193%2875%2990111-3&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 187,
+   "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+  },
+  {
+   "at": "2026-12-29T06:26:43-08:00",
+   "url": "https://api.crossref.org/works/10.1016/j.neuron.2013.12.025",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 78863,
+   "sha256": "58f15bdc07c4fe5c241fb4b2ac5b39e35751e294bfb8ddd80ff61a560770e681"
+  },
+  {
+   "at": "2026-12-29T06:26:46-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1016%2Fj.neuron.2013.12.025&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 187,
+   "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+  },
+  {
+   "at": "2026-12-29T06:26:48-08:00",
+   "url": "https://api.crossref.org/works/10.1038/nature04131",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 29028,
+   "sha256": "6b551433071c8ff92abcb05d5a5d97a317f5cb9241eba1e68dde9e5cfa78f1e3"
+  },
+  {
+   "at": "2026-12-29T06:26:53-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1038%2Fnature04131&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 187,
+   "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+  },
+  {
+   "at": "2026-12-29T06:26:55-08:00",
+   "url": "https://api.crossref.org/works/10.1038/s41586-024-07566-y",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 11488,
+   "sha256": "50b94f141064f81eaf473115451c225a68d6ccb23f9927f149342cfb7e502c72"
+  },
+  {
+   "at": "2026-12-29T06:26:59-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1038%2Fs41586-024-07566-y&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 3970,
+   "sha256": "d06f8308de5774398870782775f179b5d44920d1f918430a14bd6aa092375fe9"
+  },
+  {
+   "at": "2026-12-29T06:27:00-08:00",
+   "url": "https://api.crossref.org/works/10.1086/406755",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 1879,
+   "sha256": "60f856475eaad8e7f7388d726ced4be339604c5801ae5380c7393c80161a9ce8"
+  },
+  {
+   "at": "2026-12-29T06:27:04-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1086%2F406755&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 187,
+   "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+  },
+  {
+   "at": "2026-12-29T06:27:06-08:00",
+   "url": "https://api.crossref.org/works/10.1093/biomet/26.4.404",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 1968,
+   "sha256": "65939f120e1be7db3fd6f04a2d1c21dff8b46018b94bc776babfdfe8fefc75c7"
+  },
+  {
+   "at": "2026-12-29T06:27:09-08:00",
+   "url": "https://api.crossref.org/works?filter=updates:10.1093%2Fbiomet%2F26.4.404&rows=50",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 187,
+   "sha256": "dab281f43ad947bb08ca06d68c317ea0a47c313b76a55bb39b51b70556153336"
+  },
+  {
+   "at": "2026-12-29T06:27:11-08:00",
+   "url": "https://api.datacite.org/dois/10.5281/zenodo.10866595",
+   "attempt": 1,
+   "http": 200,
+   "retry_after": null,
+   "bytes": 6147,
+   "sha256": "3c978e9c2d1fe024b130e01bb5283875a0083b038e4f55d9569bbc77fb034134"
+  }
+ ],
+ "n_429": 0
+}

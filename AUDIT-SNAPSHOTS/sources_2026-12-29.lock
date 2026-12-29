@@ -1,0 +1,10 @@
+# sources_2026-12-29.lock - dated lock for the 29 Dec 2026 bounded re-check
+# Sits beside the untouched 17 Dec 2026 sources.lock. Same five tab-separated columns.
+# blacklight and metascience: downloaded 29 Dec 2026 6:09 AM PST. retraction_watch: GitLab commit 8dba7893f97ff393b4920bb56395bc2cc54d3306 (28 Dec 2026 3:00:10 PM PST).
+# The third-party CSV files are not redistributed in this repository.
+# Row counts are parsed CSV records, excluding the header row.
+#
+# name	url	bytes	rows	sha256
+blacklight	https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv	466414	500	5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d
+metascience	https://metascienceobservatory.org/scaling-forensic-metascience/findings/projects/europepmc-rng/csv	2192764	567	09bc4a90100b5ba64f2020f337a34a24344228ba9d0ffedf6ec97efe8de70551
+retraction_watch	https://gitlab.com/crossref/retraction-watch-data/-/raw/8dba7893f97ff393b4920bb56395bc2cc54d3306/retraction_watch.csv	69266797	75022	af6c0d02c4ad8cc617ed6445fb385183505ffeba05ca131e8840cfa6aa3bf777

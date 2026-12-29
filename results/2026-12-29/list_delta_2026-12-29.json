@@ -1,0 +1,167 @@
+{
+ "columns": {
+  "blacklight": {
+   "old": [
+    "journal",
+    "year",
+    "title",
+    "citation_count",
+    "paper_link",
+    "source_data_link",
+    "summary",
+    "note"
+   ],
+   "new": [
+    "journal",
+    "year",
+    "title",
+    "citation_count",
+    "paper_link",
+    "source_data_link",
+    "summary",
+    "note"
+   ]
+  },
+  "metascience": {
+   "old": [
+    "minor",
+    "doi",
+    "finding_url",
+    "authors",
+    "title",
+    "journal",
+    "volume",
+    "issue",
+    "pages",
+    "year",
+    "citations",
+    "badges",
+    "severity",
+    "review",
+    "reviewed_by",
+    "reviewed_on",
+    "ai_model",
+    "source",
+    "added",
+    "pubpeer_date",
+    "email_dates",
+    "repo_url",
+    "finding",
+    "card_markdown"
+   ],
+   "new": [
+    "minor",
+    "doi",
+    "finding_url",
+    "authors",
+    "title",
+    "journal",
+    "volume",
+    "issue",
+    "pages",
+    "year",
+    "citations",
+    "badges",
+    "severity",
+    "review",
+    "reviewed_by",
+    "reviewed_on",
+    "ai_model",
+    "source",
+    "added",
+    "pubpeer_date",
+    "email_dates",
+    "repo_url",
+    "finding",
+    "card_markdown"
+   ]
+  },
+  "retraction_watch": {
+   "old": [
+    "Record ID",
+    "Title",
+    "Subject",
+    "Institution",
+    "Journal",
+    "Publisher",
+    "Country",
+    "Author",
+    "URLS",
+    "ArticleType",
+    "RetractionDate",
+    "RetractionDOI",
+    "RetractionPubMedID",
+    "OriginalPaperDate",
+    "OriginalPaperDOI",
+    "OriginalPaperPubMedID",
+    "RetractionNature",
+    "Reason",
+    "Paywalled",
+    "Notes",
+    ""
+   ],
+   "new": [
+    "Record ID",
+    "Title",
+    "Subject",
+    "Institution",
+    "Journal",
+    "Publisher",
+    "Country",
+    "Author",
+    "URLS",
+    "ArticleType",
+    "RetractionDate",
+    "RetractionDOI",
+    "RetractionPubMedID",
+    "OriginalPaperDate",
+    "OriginalPaperDOI",
+    "OriginalPaperPubMedID",
+    "RetractionNature",
+    "Reason",
+    "Paywalled",
+    "Notes",
+    ""
+   ]
+  }
+ },
+ "blacklight": {
+  "old": 500,
+  "new": 500,
+  "added": [],
+  "removed": [],
+  "changed_fields": {
+   "summary": 131,
+   "note": 1,
+   "source_data_link": 5
+  }
+ },
+ "metascience": {
+  "old": 412,
+  "new": 567,
+  "old_distinct": 412,
+  "new_distinct": 567,
+  "removed_matching_any_of_58": [],
+  "severity": {
+   "": 513,
+   "undisclosed generated data file": 50,
+   "minor issue": 4
+  },
+  "added_count": 157,
+  "removed_count": 2,
+  "removed_also_in_blacklight_count": 2
+ },
+ "retraction_watch": {
+  "id_col": "Record ID",
+  "old": 74800,
+  "new": 75022,
+  "added": 222,
+  "removed": 0,
+  "added_by_nature": {
+   "Retraction": 216,
+   "Correction": 5,
+   "Expression of concern": 1
+  },
+  "changed": 172
+ }
+}

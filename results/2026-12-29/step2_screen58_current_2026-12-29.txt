@@ -1,0 +1,76 @@
+# wrapper 2026-12-29: unmodified screen.py sha256=1d3a3106781d23ff63d8c4827c67547e0c44bbe12a26f1c0743aabd43e8b27ba
+# lock actually used: AUDIT-SNAPSHOTS/sources_2026-12-29.lock sha256=eb76d79ce16ca78b3c524de3ec9328f26213bba75dcb0b6610b235ea2d3088a6
+# citations actually used: data/citations.csv sha256=9f587744c69b00cd201f7a58c009f165e19e0858162af079df6e38d5ed25e78e
+== 1. Snapshot check against AUDIT-SNAPSHOTS/sources.lock
+  blacklight: OK bytes=466414 sha256=5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d
+  metascience: OK bytes=2192764 sha256=09bc4a90100b5ba64f2020f337a34a24344228ba9d0ffedf6ec97efe8de70551
+  retraction_watch: OK bytes=69266797 sha256=af6c0d02c4ad8cc617ed6445fb385183505ffeba05ca131e8840cfa6aa3bf777
+  blacklight: parsed rows=500 expected=500 OK
+  metascience: parsed rows=567 expected=567 OK
+  retraction_watch: parsed rows=75022 expected=75022 OK
+== 2. Positive control
+  10.1038/s41586-026-10464-0: Blacklight rows [194], Metascience Observatory rows [76] -> PASS
+== 3. Negative controls
+  Shannon 1948 (10.1002/j.1538-7305.1948.tb01338.x): Blacklight hits 0, Metascience Observatory hits 0 -> PASS
+  Shumailov et al. 2024 (10.1038/s41586-024-07566-y): Blacklight hits 0, Metascience Observatory hits 0 -> PASS
+== 4. Citation join (data/citations.csv)
+  C001 arxiv:1606.03137 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C002 arxiv:1606.06565 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C003 arxiv:1611.08219 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C004 arxiv:1705.10720 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C005 arxiv:1706.03741 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C006 arxiv:1803.04585 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C007 arxiv:1805.00899 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C008 arxiv:1810.08575 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C009 arxiv:1906.01820 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C010 arxiv:1912.01683 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C011 arxiv:2012.08630 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C012 arxiv:2206.13353 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C013 arxiv:2209.00626 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C014 arxiv:2211.03540 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C015 arxiv:2212.08073 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C016 arxiv:2305.04388 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C017 arxiv:2305.17493 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C018 arxiv:2310.00429 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C019 arxiv:2310.13548 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C020 arxiv:2402.07043 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C021 arxiv:2404.01413 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C022 arxiv:2602.11865 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C023 arxiv:2603.28052 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C024 arxiv:2606.30571 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C025 arxiv:2608.10218 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C026 arxiv:2608.11095 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C027 arxiv:2608.26546 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C028 arxiv:2608.27443 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C029 arxiv:2609.09090 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C030 arxiv:2609.14858 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C031 arxiv:2610.36449 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C032 arxiv:2611.02216 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C033 arxiv:2612.02442 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C034 arxiv:2612.03914 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C035 arxiv:2612.23541 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C036 doi:10.1002/j.1538-7305.1948.tb01338.x | BL 0 | MO 0 | RW adverse 0 | no hit
+  C037 doi:10.1007/s13347-020-00415-6 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C038 doi:10.1016/0022-5193(75)90111-3 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C039 doi:10.1016/j.neuron.2013.12.025 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C040 doi:10.1038/nature04131 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C041 doi:10.1038/s41586-024-07566-y | BL 0 | MO 0 | RW adverse 0 | no hit
+  C042 doi:10.1086/406755 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C043 doi:10.1093/biomet/26.4.404 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C044 doi:10.5281/zenodo.10866595 | BL 0 | MO 0 | RW adverse 0 | no hit
+  C045 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C046 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C047 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C048 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C049 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C050 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C051 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C052 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C053 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C054 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C055 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C056 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C057 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  C058 title-only:- | BL 0 | MO 0 | RW adverse 0 | no hit
+  citations screened: 58; RNG-list hits: 0; Retraction Watch retractions or expressions of concern: 0
+RESULT: PASS (snapshots match sources.lock; positive and negative controls pass; 0 RNG-list hits; 0 Retraction Watch retractions or expressions of concern)
